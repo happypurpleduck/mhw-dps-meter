@@ -10,20 +10,20 @@ importers:
     dependencies:
       '@solidjs/web':
         specifier: 2.0.0-rc.18
-        version: 2.0.0-rc.18(solid-js@2.0.0-rc.18)
+        version: 2.0.0-rc.18(solid-js@2.0.4)
       '@tanstack/charts':
         specifier: 1.1.0
-        version: 1.1.0(solid-js@2.0.0-rc.18)
+        version: 1.1.0(solid-js@2.0.4)
       '@tanstack/table-core':
         specifier: 9.3.1
         version: 9.3.1
       solid-js:
-        specifier: 2.0.0-rc.18
-        version: 2.0.0-rc.18
+        specifier: 2.0.4
+        version: 2.0.4
     devDependencies:
       '@solidjs/vite-plugin':
         specifier: 3.0.0-next.51
-        version: 3.0.0-next.51(@solidjs/web@2.0.0-rc.18(solid-js@2.0.0-rc.18))(solid-js@2.0.0-rc.18)(vite@8.3.5(@types/node@26.4.1)(jiti@2.7.0))
+        version: 3.0.0-next.51(@solidjs/web@2.0.0-rc.18(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.5(@types/node@26.4.1)(jiti@2.7.0))
       '@tailwindcss/vite':
         specifier: ^4.3.3
         version: 4.3.3(vite@8.3.5(@types/node@26.4.1)(jiti@2.7.0))
@@ -310,8 +310,8 @@ packages:
   '@solidjs/compiler@2.0.0-rc.20':
     resolution: {integrity: sha512-veV/ZXim3UeX5Klelp3DiPwseR01/EX/K3i0iVdi+9EZfoRVVzoTIP7lTXP8hTng5/MsFaiZ4mqbDt/57IWHlg==}
 
-  '@solidjs/signals@2.0.0-rc.20':
-    resolution: {integrity: sha512-BIL5dKm0dAtPGsCEuLSNw60spDbmYG5QFK+aHUxPIgPLweA8IeJKd62DiqqqU/jqX0x39ty31GoP1n+ZINkrcg==}
+  '@solidjs/signals@2.0.4':
+    resolution: {integrity: sha512-U/Z0DOsoJO18Wsw/5piSrJhtj85nMOOD/ldn8ZP+CCA5RVcu4GDheNTOECOZwxCS+l7BVIzIakToJC91Q6lMXQ==}
     engines: {node: '>=22.12.0'}
 
   '@solidjs/vite-plugin@3.0.0-next.51':
@@ -571,9 +571,6 @@ packages:
 
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
-
-  csstype@3.2.3:
-    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
   d3-array@2.12.1:
     resolution: {integrity: sha512-B0ErZK/66mHtEsR1TkPEEkwdy+WDesimkM5gpZr5Dsg54BiTA5RXtYW5qTLIAcekaS9xfZrzBLF/OAkB3Qn1YQ==}
@@ -989,12 +986,22 @@ packages:
     peerDependencies:
       seroval: ^1.0
 
+  seroval-plugins@1.8.0:
+    resolution: {integrity: sha512-96vBb12rDvPPwdKUgWw1op3fGq8AVBFOr0IllbnM72yR5J9WWXF18cQ4g1XfDO7HCyh2dt70P3XdtyRayP8FWg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      seroval: ^1.8.0
+
   seroval@1.7.0:
     resolution: {integrity: sha512-FU+LUkmDzWNsJ6oubZFN3dGPKny53DRhPJG6nftEaXDL8MIn19+kEE1Gvc+63Go+qPOwVUlKIdKhsu2HN6tksw==}
     engines: {node: '>=20'}
 
-  solid-js@2.0.0-rc.18:
-    resolution: {integrity: sha512-g4KjUQUjfqvqHYnBddN5nVAF7DFcDjtuH+NeDu/26vx6SlSDiqBJS8jsNag6VpdKAnfK8oLfphogEhXtM4UOyw==}
+  seroval@1.8.2:
+    resolution: {integrity: sha512-zmMxi/9MdLK1MKazLmIP6Rk39RuK0Xydd+QHeOYntS37olJeTjB3+nwVj4ce/ZWiZJeRhcO5htfxt0mUzQBscQ==}
+    engines: {node: '>=20'}
+
+  solid-js@2.0.4:
+    resolution: {integrity: sha512-RaBVDtzYGgQEAcMa9QgyT8UdzOayFgXJ1w1/f8vz7aoeF5tQDZwrHLfM1PDTIuprb8RdMWFGZwwyKCXtXEUX0w==}
     engines: {node: '>=22.12.0'}
 
   source-map-js@1.2.1:
@@ -1393,29 +1400,29 @@ snapshots:
       '@solidjs/compiler-wasm32-wasi': 2.0.0-rc.20
       '@solidjs/compiler-win32-x64-msvc': 2.0.0-rc.20
 
-  '@solidjs/signals@2.0.0-rc.20': {}
+  '@solidjs/signals@2.0.4': {}
 
-  '@solidjs/vite-plugin@3.0.0-next.51(@solidjs/web@2.0.0-rc.18(solid-js@2.0.0-rc.18))(solid-js@2.0.0-rc.18)(vite@8.3.5(@types/node@26.4.1)(jiti@2.7.0))':
+  '@solidjs/vite-plugin@3.0.0-next.51(@solidjs/web@2.0.0-rc.18(solid-js@2.0.4))(solid-js@2.0.4)(vite@8.3.5(@types/node@26.4.1)(jiti@2.7.0))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@babel/core': 7.29.7
       '@solidjs/babel-plugin': 2.0.0-rc.20(@babel/core@7.29.7)
       '@solidjs/compiler': 2.0.0-rc.20
-      '@solidjs/web': 2.0.0-rc.18(solid-js@2.0.0-rc.18)
+      '@solidjs/web': 2.0.0-rc.18(solid-js@2.0.4)
       '@types/babel__core': 7.20.5
       merge-anything: 5.1.7
-      solid-js: 2.0.0-rc.18
+      solid-js: 2.0.4
       vite: 8.3.5(@types/node@26.4.1)(jiti@2.7.0)
       vitefu: 1.1.3(vite@8.3.5(@types/node@26.4.1)(jiti@2.7.0))
     transitivePeerDependencies:
       - '@tsrx/core'
       - supports-color
 
-  '@solidjs/web@2.0.0-rc.18(solid-js@2.0.0-rc.18)':
+  '@solidjs/web@2.0.0-rc.18(solid-js@2.0.4)':
     dependencies:
       seroval: 1.7.0
       seroval-plugins: 1.7.0(seroval@1.7.0)
-      solid-js: 2.0.0-rc.18
+      solid-js: 2.0.4
 
   '@tailwindcss/node@4.3.3':
     dependencies:
@@ -1485,7 +1492,7 @@ snapshots:
       tailwindcss: 4.3.3
       vite: 8.3.5(@types/node@26.4.1)(jiti@2.7.0)
 
-  '@tanstack/charts@1.1.0(solid-js@2.0.0-rc.18)':
+  '@tanstack/charts@1.1.0(solid-js@2.0.4)':
     dependencies:
       '@types/d3-force': 3.0.10
       '@types/d3-geo': 3.1.1
@@ -1507,7 +1514,7 @@ snapshots:
       d3-zoom: 3.0.0
       tslib: 2.8.1
     optionalDependencies:
-      solid-js: 2.0.0-rc.18
+      solid-js: 2.0.4
 
   '@tanstack/store@0.11.2': {}
 
@@ -1608,8 +1615,6 @@ snapshots:
   chai@6.3.0: {}
 
   convert-source-map@2.0.0: {}
-
-  csstype@3.2.3: {}
 
   d3-array@2.12.1:
     dependencies:
@@ -1945,14 +1950,19 @@ snapshots:
     dependencies:
       seroval: 1.7.0
 
+  seroval-plugins@1.8.0(seroval@1.8.2):
+    dependencies:
+      seroval: 1.8.2
+
   seroval@1.7.0: {}
 
-  solid-js@2.0.0-rc.18:
+  seroval@1.8.2: {}
+
+  solid-js@2.0.4:
     dependencies:
-      '@solidjs/signals': 2.0.0-rc.20
-      csstype: 3.2.3
-      seroval: 1.7.0
-      seroval-plugins: 1.7.0(seroval@1.7.0)
+      '@solidjs/signals': 2.0.4
+      seroval: 1.8.2
+      seroval-plugins: 1.8.0(seroval@1.8.2)
 
   source-map-js@1.2.1: {}
 
